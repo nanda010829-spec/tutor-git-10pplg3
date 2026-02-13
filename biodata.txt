@@ -1,2 +1,4 @@
 nama : nanda
 kelas: 10 pplg 3
+jenis kelamin : perempuan
+sekolah: smk budi bakti ciweidey
